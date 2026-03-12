@@ -9,7 +9,7 @@ import java.util.Base64;
 public class AesUtil {
 
     private static final String ALGORITHM = "AES";
-    private static final String SECRET_KEY = "usersapi1234567890abcdef12345678"; // 32 chars = 256 bits
+    private static final String SECRET_KEY = "diego1234567890abcdef12345678"; // 32 chars = 256 bits
 
     private static SecretKeySpec getKey() {
         byte[] keyBytes = SECRET_KEY.getBytes();

@@ -11,7 +11,7 @@ import java.util.Date;
 @Component
 public class JwtUtil {
 
-    private static final String SECRET = "usersapi-secret-key-1234567890abcdefghij";
+    private static final String SECRET = "diego-secret-key-1234567890abcdefghij";
     private static final long EXPIRATION = 1000 * 60 * 60 * 24; // 24 hours
 
     private SecretKey getKey() {
